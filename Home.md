@@ -22,7 +22,7 @@ This is a tutorial that covers the basics in using Drake53's c# toolchain to cre
 - Spawn Units to Hit
 - Add Spell Functionality 
 
-[Polish Your Spell](https://github.com/Qbz23/War3CSharpTutorial/wiki/5.-Polish-The-Spell)
+[Polish the Spell](https://github.com/Qbz23/War3CSharpTutorial/wiki/5.-Polish-The-Spell)
 - Facing and Animation
 - Dynamic Follow-through Time 
 - Special Effects
