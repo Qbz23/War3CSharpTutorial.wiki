@@ -1,7 +1,7 @@
 ## War3 C# 
 
 - [Hive Workshop Thread](https://www.hiveworkshop.com/threads/c-mapmaking-in-csharp.317839/)
-- [Drake53's War3Map Temaplate](https://github.com/Drake53/War3Map.Template)
+- [Drake53's War3Map Template](https://github.com/Drake53/War3Map.Template)
 - [Drake53's War3 Standard Library](https://github.com/Drake53/War3Lib)
 - [Drake53's mapping of Warcraft3's Common and Blizzard Apis](https://github.com/Drake53/War3Api)
 - [Drake53's .net implementation of Warcraft 3 Libraries](https://github.com/Drake53/War3Net)
