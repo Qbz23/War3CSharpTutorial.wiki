@@ -1,6 +1,6 @@
 This is a tutorial that covers the basics in using Drake53's c# toolchain to create Warcraft 3 maps. 
 
-[Set Up Enviornment](https://github.com/Qbz23/War3CSharpTutorial/wiki/1.-Set-Up-Enviornment) 
+[Set Up Enviornment](https://github.com/Qbz23/War3CSharpTutorial/wiki/1.-Set-Up-Environment) 
 - Download Needed Software
 - Clone the Template
 - Setup Launcher Project 
