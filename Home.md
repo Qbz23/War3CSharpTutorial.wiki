@@ -25,7 +25,7 @@
 - Dynamic Follow-through Time 
 - Special Effects
 
-[Advanced Tips](https://github.com/Qbz23/War3CSharpTutorial/wiki/Advanced Tips)
+[Advanced Tips](https://github.com/Qbz23/War3CSharpTutorial/wiki/Advanced_Tips)
 - Action Overhead
 - TriggerSleepAction
 
