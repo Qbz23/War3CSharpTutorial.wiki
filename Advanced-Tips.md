@@ -50,7 +50,7 @@ void SetUpTrigger()
 
 ## Avoid TriggerSleepAction 
 
-TriggerSleepAction isn't accurate with respect to things like game lag or the game being paused. If your trigger relies on precise timing, you should use timers instead. 
+You might have noticed the dynamic follow through time isn't as precise as you might have hoped. This is probably due to using TriggerSleepAction. TriggerSleepAction isn't accurate with respect to things like game lag or the game being paused. If your code relies on precise timing, you should use timers instead. 
 
 You could add a helper like the following to do something after a delay with a timer.
 ```C#
