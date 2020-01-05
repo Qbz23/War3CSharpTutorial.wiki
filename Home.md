@@ -1,1 +1,37 @@
-Welcome to the War3CSharpTutorial wiki!
+[Set Up Your Enviornment](https://github.com/Qbz23/War3CSharpTutorial/wiki/1.-Set-Up-Your-Enviornment) 
+- Download Needed Software
+- Clone the Template
+- Setup Launcher Project 
+- Change Map Properties
+- Add Come Custom Code
+
+[Terrain](https://github.com/Qbz23/War3CSharpTutorial/wiki/2.-Terrain)
+- Programmatic Terrain
+- Supplying an Existing Map
+- Handcrafted Terrain 
+
+[Custom Data](https://github.com/Qbz23/War3CSharpTutorial/wiki/3.-Custom-Data)
+- Create and Spawn a Custom Unit
+- Create and Grant a Custom Ability 
+- Add a Custom Icon
+
+[Code a Spell](https://github.com/Qbz23/War3CSharpTutorial/wiki/4.-Code-a-Spell)
+- React to a Spell Being Cast
+- Spawn Units to Hit
+- Add Spell Functionality 
+
+[Polish Your Spell](https://github.com/Qbz23/War3CSharpTutorial/wiki/5.-Polish-The-Spell)
+- Facing and Animation
+- Dynamic Follow-through Time 
+- Special Effects
+
+[Advanced Tips](https://github.com/Qbz23/War3CSharpTutorial/wiki/AdvancedTips)
+- Action Overhead
+- TriggerSleepAction
+
+[References](https://github.com/Qbz23/War3CSharpTutorial/wiki/References)
+- War3 C#
+- Jass Manual 
+- Other Tutorials
+
+
