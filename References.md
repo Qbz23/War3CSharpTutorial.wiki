@@ -19,4 +19,4 @@
 - [SD_Ryoko's Weapons and Attachments Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/attachments.php)
 - Command Card Coordinates, [provided by Ozzdog on thehelper.net](https://www.thehelper.net/threads/button-positions.35582/)
 
-- ![asdasd](http://world-editor-tutorials.thehelper.net/units/uniteditor1.jpg)
+![asdasd](http://world-editor-tutorials.thehelper.net/units/uniteditor1.jpg)
