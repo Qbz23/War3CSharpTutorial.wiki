@@ -17,3 +17,6 @@
 - [XXXconanXXX's Channel Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/cat_usersubmit.php?view=14972)
 - [Darg's Custom Icon Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/icons.php)
 - [SD_Ryoko's Weapons and Attachments Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/attachments.php)
+- Command Card Coordinates, [provided by Ozzdog on thehelper.net](https://www.thehelper.net/threads/button-positions.35582/)
+
+- ![](http://world-editor-tutorials.thehelper.net/units/uniteditor1.jpg)
