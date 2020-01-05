@@ -47,3 +47,39 @@ void SetUpTrigger()
     // No need to add action, action function called from condition if condition met
 }
 ```
+
+## Avoid TriggerSleepAction 
+
+TriggerSleepAction isn't accurate with respect to things like game lag or the game being paused. If your trigger relies on precise timing, you should use timers instead. 
+
+You could add a helper like the following to do something after a delay with a timer.
+```C#
+public static void InvokeDelayed(this System.Action func, float delay)
+{
+    var timer = CreateTimer();
+    TimerStart(timer, delay, false, () =>
+    {
+        DestroyTimer(timer);
+        func();
+    });
+}
+```
+
+This helper could replace TriggerSleepAction usage like...
+
+```C#
+TriggerSleepAction(10.0f);
+DisplayTextToPlayer(GetLocalPlayer(), 0, 0, "Delayed Message");
+```
+
+to instead be...
+
+```C#
+System.Action print = () =>
+{
+    DisplayTextToPlayer(GetLocalPlayer(), 0, 0, "Delayed Message");
+};
+InvokeDelayed(print, 10.0f);
+```
+
+And your timings will be more resilient to things like game lag. 
