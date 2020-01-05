@@ -2,7 +2,7 @@ This is a tutorial that covers the basics in using Drake53's C# toolchain to cre
 
 [Set Up Environment](https://github.com/Qbz23/War3CSharpTutorial/wiki/1.-Set-Up-Environment) 
 - Download Needed Software
-- Clone the Temp?late
+- Clone the Template
 - Setup Launcher Project 
 - Change Map Properties
 - Add Custom Code
