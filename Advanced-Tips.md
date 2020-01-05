@@ -19,6 +19,7 @@ void SetUpTrigger()
     TriggerRegister*Event(myTrigger, ...);
     TriggerAddCondition(myTrigger, Condition(myTriggerCondition));
     TriggerAddAction(myTrigger, myTriggerAction);
+}
 ```
 
 It's better practice to just call the action from your condition like the following...
