@@ -1,4 +1,4 @@
-[Set Up Your Enviornment](https://github.com/Qbz23/War3CSharpTutorial/wiki/1.-Set-Up-Your-Enviornment) 
+[Set Up Enviornment](https://github.com/Qbz23/War3CSharpTutorial/wiki/1.-Set-Up-Enviornment) 
 - Download Needed Software
 - Clone the Template
 - Setup Launcher Project 
