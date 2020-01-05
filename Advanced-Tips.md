@@ -16,7 +16,7 @@ void myTriggerAction()
 void SetUpTrigger()
 {
     trigger myTrigger = CreateTrigger();
-    TriggerRegister*Event(myTrigger, ...);
+    TriggerRegisterEvent(myTrigger, ...);
     TriggerAddCondition(myTrigger, Condition(myTriggerCondition));
     TriggerAddAction(myTrigger, myTriggerAction);
 }
@@ -42,7 +42,7 @@ void myTriggerAction()
 void SetUpTrigger()
 {
     trigger myTrigger = CreateTrigger();
-    TriggerRegister*Event(myTrigger, ...);
+    TriggerRegisterEvent(myTrigger, ...);
     TriggerAddCondition(myTrigger, Condition(myTriggerCondition));
     // No need to add action, action function called from condition if condition met
 }
