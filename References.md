@@ -17,7 +17,7 @@
 - [XXXconanXXX's Channel Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/cat_usersubmit.php?view=14972)
 - [Darg's Custom Icon Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/icons.php)
 - [SD_Ryoko's Weapons and Attachments Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/attachments.php)
-- [Chocobo's Custom SOund Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/cat_usersubmit.php?view=39614)
+- [Chocobo's Custom Sound Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/cat_usersubmit.php?view=39614)
 - [h3ih02's Color Tags And Linebreaks Tutorial on Hive Workshop](https://www.hiveworkshop.com/threads/warcraft-iii-color-tags-and-linebreaks.31386/)
 - Command Card Coordinates [provided by Ozzdog on thehelper.net](https://www.thehelper.net/threads/button-positions.35582/)
 
