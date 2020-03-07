@@ -20,6 +20,7 @@
 - [Chocobo's Custom Sound Tutorial on World Editor Tutorials](http://world-editor-tutorials.thehelper.net/cat_usersubmit.php?view=39614)
 - [h3ih02's Color Tags And Linebreaks Tutorial on Hive Workshop](https://www.hiveworkshop.com/threads/warcraft-iii-color-tags-and-linebreaks.31386/)
 - [supertoinkz's Hero Glow Tutorial on Hive Workshop](https://www.hiveworkshop.com/threads/how-to-add-hero-glow-without-modeling.146416/)
+- [Derp's Beginner's Guide to Lightning Effects on Hive Workshop](https://www.hiveworkshop.com/threads/beginners-guide-to-lightning-effects.220370/)
 - [Ghan explains Armor Calculation on thehelper.net](https://www.thehelper.net/threads/armor-formula-question.55630/)
 - [Razor Hedge Fan's Gates Tutorial on Hive Workshop](https://www.hiveworkshop.com/threads/opening-closing-gates.186506/)
 - Command Card Coordinates [provided by Ozzdog on thehelper.net](https://www.thehelper.net/threads/button-positions.35582/)
